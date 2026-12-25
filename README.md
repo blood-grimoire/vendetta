@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.png" alt="Vendetta" width="280"></p>
+
 # Vendetta
 
 **Status:** 📜 PROPOSED — named and mapped in [the Grimoire](https://github.com/blood-grimoire/grimoire/blob/main/GRIMOIRE.md), not yet cast.
